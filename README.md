@@ -15,7 +15,7 @@ I like the space between deep tech and the people who have to use it: building t
 
 #### Selected work
 
-| Project | |
+| Project | What it does |
 |---|---|
 | [**greenlight**](https://github.com/JaviCKP/greenlight) | Zero-dependency CI critical-path profiler and test-integrity gate for coding agents. `uvx greenlight-ci` |
 | [**qiskit-qkd**](https://github.com/JaviCKP/qiskit-qkd) | Reproducible QKD lab (BB84, E91) with realistic optical channels, decoy states and eavesdroppers. |
