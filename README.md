@@ -13,6 +13,10 @@ I like the space between deep tech and the people who have to use it: building t
 - 🛰️ **Network & OT security**: detection labs and honeypots
 - ⚛️ **Quantum communication**: QKD simulation (my final-year project was in quantum computing)
 
+#### Open source
+
+- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python/issues/6781)**: profiled the CI and test suite and proposed a set of speedups that landed as merged changes (parallel Windows tests, faster Git and tracing tests, parallel coverage: 247s → 137s). Co-author of [#6787](https://github.com/openai/openai-agents-python/pull/6787), [#6792](https://github.com/openai/openai-agents-python/pull/6792) and [#6796](https://github.com/openai/openai-agents-python/pull/6796).
+
 #### Selected work
 
 | Project | What it does |
